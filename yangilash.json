@@ -1,8 +1,9 @@
 {
-  "versiya": "71.70",
-  "sana": "2026-12-11",
-  "fayl": "sinfxona_v71_70.zip",
-  "sha256": "944015fd4398da39d4e640f9e8e6c4f8811adfdd023d1847ad0bcf1c8cdee64c",
-  "hajm": 13566668,
-  "izoh": "v71.70: o‘qituvchi taqdimoti (7-3, 7-18, 7R-9) va test oldi eslatmalar"
+    "versiya":  "74.8",
+    "sana":  "2026-12-15",
+    "fayl":  "sinfxona_v74_8.zip",
+    "sha256":  "54f1801c760c82eaf86a40f4939648d0b8ee1e1f5877bff957162465cb7752fb",
+    "hajm":  15122878,
+    "izoh":  "v74.8 Zero-Setup: PIIMA, ChSB va maktab malumotlarini saqlaydigan xavfsiz yangilash.",
+    "imzo":  "YNv2FqRWpnbqLYdb5VUpfa3dX8vTpChGkg/bofwIxVTz9mgyq8kUvOv1/cRepQx9vupFpbRIsxFut98akD0ypoTO0WMIRaMza5JziPvJ61j9MKKiwCUCloVYWOwt09oN51rPcwYBmLT43DJdAW3sZrzESkYNZNGE5BSGaFSRvjS4ow7EL0kGdijM6mA1vgndOMQEEVQYWLZUJEDvwUDVuECQEWci7yC1iclGNtrAmv6DJ+ECW+tHcEvtWa1kTBEvgrHakk+1iId6bigTNEAgGWSExEvW9YSsM1FABU1OsEsEj9t1ijzBkP4l/1VJ/9rQFmQtImrqmmygW1Mou/AYlg=="
 }
