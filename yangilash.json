@@ -1,9 +1,9 @@
 {
-  "versiya": "74.12",
+  "versiya": "74.14",
   "sana": "2026-12-16",
-  "fayl": "sinfxona_v74_12.zip",
-  "sha256": "13896081cc859736be3163e03baf03dfb104fd60a6986e32231888fec82bd0bb",
-  "hajm": 15120845,
-  "izoh": "v74.12: telefondan o'quvchi ekranlarini qulflash, hech kimdan so'ramaydigan avto-yangilash (dars tugagach yoki kechqurun o'zi o'rnatiladi).",
-  "imzo": "T0KFyxTxWSXAXmzlUMShamceW9UD6ky4FP8L+WRccNquqtDU9l5en6Syv5tqH7jqGfecxlWQF2AqQJhrnT4trBF8XBiISxahZ+hx93SmfmKUByKc/1CbRSZ9csWQqQ/RypxsMumy7oz8K+I1AR42cEosYG38Sbb3iVXzvGtgH1kJzaO7512gZMdezWr0f70yrUE6c+pFUW03AXx316n4sRGbnuz+MOe7heC+CsHsUULzr2gfsXodJyUjEMMsUXMHevVdSaDs/7vnsrxCjavZKfQs6Nfdg2qe0++DOo0f7M+Bw/IM4kbZ6RX0FFrvZobDGEkUtBqFaGmmr8wapla6HA=="
+  "fayl": "sinfxona_v74_14.zip",
+  "sha256": "bbb04f1cc9b53dce0c69b697507f7142845a2591b461e69f9fa76ec14d59afb3",
+  "hajm": 15168921,
+  "izoh": "v74.14: 3D Kompyuter yig'ish laboratoriyasi (9-11-sinf apparat darslari), v74.13 robot qo'li va multimetr laboratoriyasi, telefon ulash yo'riqnomasi",
+  "imzo": "Aj1egLOXKuDqrleuMcCdQAni5Z/fEAVaWubF4Ijd20825yyvkIYlFd4VD8nnryRhkB0dw4rxqrtT+oycaZ6uweN0WsNjtMfoLaaTjb+KULRycZs+nre7Lssus8eAlyVoLFQs54T35W9xDQS5eg53u//0QwNF7NTNA5I06XEqJ7Ka2AgAoJKSSp1dsJ5Tz5w3fEfLqJDMZDs20c3uCvlMcBX1ms8KPx7Uv469xMGtuJP/e3OQkVAt2/kNsBGLRzAuBjF9NFNQGjVqcpp6BUgzKpYPX+LnnkqMGOHvO3Bnw14e/dG3m+ntcp9OJg0mH7Syh6AB1S+rkr53NmnZ9K/7Kw=="
 }
