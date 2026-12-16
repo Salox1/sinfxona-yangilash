@@ -1,9 +1,9 @@
 {
-  "versiya": "74.11",
+  "versiya": "74.12",
   "sana": "2026-12-16",
-  "fayl": "sinfxona_v74_11.zip",
-  "sha256": "bac49b14289d49e6de1f7f50c5bdaf8c48cb0e7f94869d908a8090ad57c57852",
-  "hajm": 15120190,
-  "izoh": "v74.11: telefon PIN ulanishi, Yangi versiya bor tugmasi, LAN qalqoni, Scratch/Tarmoq nol to'siq, 3D laboratoriyalar.",
-  "imzo": "bDLHB3hqIlUUm5yZpSHVfvV0cLO7DPh968RSxO1jLxK8YTCJcV2pnTrwd6BG0edOD2IYjolS9oG2ZJljli5LxHGzWJTcJQMI1OeD7L1Z0Xr1zNVIB/ILhJLBq19Y4ahlVzSfYvV/CeVWVQ7/AlNU4cuIHXyAgefDXO0ji1uBH5/xYWnMwfFkX5AlRUBY9Ng9DG/3hyI3sbtkNTNiMyrq+dcVhP34zNnrlRZi3mLd3U17BPY831STSL6ZveOsJbr2Q9ELtkkMg15uiC8oJxwVtT6n/5r+0sEHzwrDp7Tp+V5j2yZiR8MGyYqrBnISUCqLIB8eKZ7EaORrfl2cSz6lMA=="
+  "fayl": "sinfxona_v74_12.zip",
+  "sha256": "13896081cc859736be3163e03baf03dfb104fd60a6986e32231888fec82bd0bb",
+  "hajm": 15120845,
+  "izoh": "v74.12: telefondan o'quvchi ekranlarini qulflash, hech kimdan so'ramaydigan avto-yangilash (dars tugagach yoki kechqurun o'zi o'rnatiladi).",
+  "imzo": "T0KFyxTxWSXAXmzlUMShamceW9UD6ky4FP8L+WRccNquqtDU9l5en6Syv5tqH7jqGfecxlWQF2AqQJhrnT4trBF8XBiISxahZ+hx93SmfmKUByKc/1CbRSZ9csWQqQ/RypxsMumy7oz8K+I1AR42cEosYG38Sbb3iVXzvGtgH1kJzaO7512gZMdezWr0f70yrUE6c+pFUW03AXx316n4sRGbnuz+MOe7heC+CsHsUULzr2gfsXodJyUjEMMsUXMHevVdSaDs/7vnsrxCjavZKfQs6Nfdg2qe0++DOo0f7M+Bw/IM4kbZ6RX0FFrvZobDGEkUtBqFaGmmr8wapla6HA=="
 }
