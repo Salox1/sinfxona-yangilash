@@ -1,9 +1,9 @@
 {
-    "versiya":  "74.10",
-    "sana":  "2026-12-15",
-    "fayl":  "sinfxona_v74_10.zip",
-    "sha256":  "0b0d6fb628465df3c9b7f2289117632d69cac609cfe5984461cbebc70c55eb32",
-    "hajm":  15134815,
-    "izoh":  "v74.10: CHSB Plus himoyasi, eski oquvchi agentlari uchun LAN yangilanishi va ma\u0027lumotlar qalqoni.",
-    "imzo":  "RZFx9sQ2f819iWnFJjfDqK55zXjVnKly+rk0ZrqRlpe2H6ROuTKx5PGLUrH5kW0xcM762pjEOTOIZPmjIaZntTTLzuXHo/rgvDjiZ7Xi5A99T60Ji6AczEq08NmE3Ccg+oylMhMApCsj3Ik7K2ZksUW1hwnJjgIHGrnpvPiq+GNQJAsmS8Gqce0m5nbCH/UML9SNqkFJs5mSvoWDMifQdp+fCAGG5rlEn8jD+NpZ6VocHoAtXLtB51Y1LgZHgoewZLJ/nPWsWCRLbTrBRSfst66iVUKS03g1z2FkYJVHJb8sNaOSCJ0dUApv9BUu1mC309wTwFX++NyxWU1+ASDQUA=="
+  "versiya": "74.11",
+  "sana": "2026-12-16",
+  "fayl": "sinfxona_v74_11.zip",
+  "sha256": "bac49b14289d49e6de1f7f50c5bdaf8c48cb0e7f94869d908a8090ad57c57852",
+  "hajm": 15120190,
+  "izoh": "v74.11: telefon PIN ulanishi, Yangi versiya bor tugmasi, LAN qalqoni, Scratch/Tarmoq nol to'siq, 3D laboratoriyalar.",
+  "imzo": ""
 }
